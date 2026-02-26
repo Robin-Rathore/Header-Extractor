@@ -1,0 +1,227 @@
+ALL UNIQUE HEADERS / FIELD NAMES (109 total)
+============================================================
+
+--- From Excel/CSV Column Headers ---
+  Age  (found in 1 file(s))
+  Age Group Text  (found in 1 file(s))
+  Article  (found in 1 file(s))
+  Article Description  (found in 1 file(s))
+  Article Name  (found in 1 file(s))
+  Article Number  (found in 1 file(s))
+  AVAILABILITY  (found in 1 file(s))
+  Available  (found in 2 file(s))
+  AVAILABLE PACKAGE  (found in 1 file(s))
+  available pairs  (found in 1 file(s))
+  available prepacks  (found in 1 file(s))
+  Available Size Run  (found in 1 file(s))
+  Business Segment Descrip.  (found in 1 file(s))
+  Cat Core Focus  (found in 1 file(s))
+  Category  (found in 3 file(s))
+  Category marketing line Description  (found in 1 file(s))
+  Class  (found in 1 file(s))
+  Collection  (found in 1 file(s))
+  Collection name  (found in 1 file(s))
+  color  (found in 1 file(s))
+  Color  (found in 3 file(s))
+  COLOR  (found in 1 file(s))
+  Color Description  (found in 3 file(s))
+  ColorCode  (found in 1 file(s))
+  Colorway Code  (found in 1 file(s))
+  Colour  (found in 1 file(s))
+  Composition  (found in 1 file(s))
+  COO  (found in 2 file(s))
+  Department  (found in 1 file(s))
+  Description  (found in 2 file(s))
+  DESCRIPTION  (found in 1 file(s))
+  Division Text  (found in 1 file(s))
+  EAN Number  (found in 1 file(s))
+  EMP.  (found in 1 file(s))
+  Flavor/Description  (found in 1 file(s))
+  FOOTWEAR  (found in 1 file(s))
+  Format  (found in 1 file(s))
+  GENDER  (found in 1 file(s))
+  gender  (found in 1 file(s))
+  Gender Text  (found in 1 file(s))
+  Image  (found in 1 file(s))
+  IMAGE  (found in 1 file(s))
+  Item #  (found in 1 file(s))
+  Line TTL  (found in 1 file(s))
+  model  (found in 1 file(s))
+  model name  (found in 1 file(s))
+  Model Number  (found in 1 file(s))
+  MSRP  (found in 1 file(s))
+  Name  (found in 1 file(s))
+  Name Description  (found in 1 file(s))
+  Number  (found in 1 file(s))
+  Order  (found in 1 file(s))
+  Order Form  (found in 6 file(s))
+  Order Qty  (found in 1 file(s))
+  Original Retail Price  (found in 1 file(s))
+  pairs per prepack  (found in 1 file(s))
+  Pic.  (found in 1 file(s))
+  Picture  (found in 1 file(s))
+  Price  (found in 11 file(s))
+  PRICE  (found in 3 file(s))
+  Product code  (found in 1 file(s))
+  Product Group Text  (found in 1 file(s))
+  Product Status  (found in 1 file(s))
+  Product type  (found in 1 file(s))
+  Qty  (found in 2 file(s))
+  R.R.P.  (found in 1 file(s))
+  Retail  (found in 2 file(s))
+  SCALE  (found in 1 file(s))
+  season  (found in 1 file(s))
+  Sell Price  (found in 1 file(s))
+  Size  (found in 5 file(s))
+  SIZE / UNITS  (found in 1 file(s))
+  Size Run  (found in 1 file(s))
+  size runs  (found in 1 file(s))
+  SIZES  (found in 1 file(s))
+  SKU  (found in 2 file(s))
+  Sports Code Text  (found in 1 file(s))
+  Status  (found in 1 file(s))
+  STOCK  (found in 1 file(s))
+  Style  (found in 1 file(s))
+  STYLE  (found in 1 file(s))
+  Style / Color  (found in 1 file(s))
+  Style Group  (found in 1 file(s))
+  Style Name  (found in 1 file(s))
+  Sub Brand Description  (found in 1 file(s))
+  Total  (found in 1 file(s))
+  TOTAL PIECES  (found in 1 file(s))
+  TOTAL UNITS  (found in 1 file(s))
+  Unit Price  (found in 1 file(s))
+  UNITS / PACKAGE  (found in 1 file(s))
+  Units per Size Run  (found in 1 file(s))
+  UPC  (found in 3 file(s))
+  UPC CODES  (found in 1 file(s))
+  YOUR PRICE  (found in 1 file(s))
+  Your Price  (found in 1 file(s))
+
+--- From Email Body Fields ---
+  DEADLINE  (found in 1 file(s))
+  EXW  (found in 9 file(s))
+  Lead time  (found in 2 file(s))
+  Lead Time  (found in 7 file(s))
+  Link to download  (found in 1 file(s))
+  Link to download the offer  (found in 1 file(s))
+  Location  (found in 2 file(s))
+  MOQ  (found in 9 file(s))
+  Order MOQ  (found in 2 file(s))
+  Pick up  (found in 1 file(s))
+  Please find attached  (found in 2 file(s))
+  Price  (found in 11 file(s))
+  Price is  (found in 2 file(s))
+  SKU MOQ  (found in 2 file(s))
+  Terms  (found in 2 file(s))
+
+--- Combined Unique List (alphabetical) ---
+  Age  [excel]
+  Age Group Text  [excel]
+  Article  [excel]
+  Article Description  [excel]
+  Article Name  [excel]
+  Article Number  [excel]
+  AVAILABILITY  [excel]
+  Available  [excel]
+  AVAILABLE PACKAGE  [excel]
+  available pairs  [excel]
+  available prepacks  [excel]
+  Available Size Run  [excel]
+  Business Segment Descrip.  [excel]
+  Cat Core Focus  [excel]
+  Category  [excel]
+  Category marketing line Description  [excel]
+  Class  [excel]
+  Collection  [excel]
+  Collection name  [excel]
+  color  [excel]
+  Color  [excel]
+  COLOR  [excel]
+  Color Description  [excel]
+  ColorCode  [excel]
+  Colorway Code  [excel]
+  Colour  [excel]
+  Composition  [excel]
+  COO  [excel]
+  DEADLINE  [email]
+  Department  [excel]
+  Description  [excel]
+  DESCRIPTION  [excel]
+  Division Text  [excel]
+  EAN Number  [excel]
+  EMP.  [excel]
+  EXW  [email]
+  Flavor/Description  [excel]
+  FOOTWEAR  [excel]
+  Format  [excel]
+  GENDER  [excel]
+  gender  [excel]
+  Gender Text  [excel]
+  Image  [excel]
+  IMAGE  [excel]
+  Item #  [excel]
+  Lead time  [email]
+  Lead Time  [email]
+  Line TTL  [excel]
+  Link to download  [email]
+  Link to download the offer  [email]
+  Location  [email]
+  model  [excel]
+  model name  [excel]
+  Model Number  [excel]
+  MOQ  [email]
+  MSRP  [excel]
+  Name  [excel]
+  Name Description  [excel]
+  Number  [excel]
+  Order  [excel]
+  Order Form  [excel]
+  Order MOQ  [email]
+  Order Qty  [excel]
+  Original Retail Price  [excel]
+  pairs per prepack  [excel]
+  Pic.  [excel]
+  Pick up  [email]
+  Picture  [excel]
+  Please find attached  [email]
+  Price  [both]
+  PRICE  [excel]
+  Price is  [email]
+  Product code  [excel]
+  Product Group Text  [excel]
+  Product Status  [excel]
+  Product type  [excel]
+  Qty  [excel]
+  R.R.P.  [excel]
+  Retail  [excel]
+  SCALE  [excel]
+  season  [excel]
+  Sell Price  [excel]
+  Size  [excel]
+  SIZE / UNITS  [excel]
+  Size Run  [excel]
+  size runs  [excel]
+  SIZES  [excel]
+  SKU  [excel]
+  SKU MOQ  [email]
+  Sports Code Text  [excel]
+  Status  [excel]
+  STOCK  [excel]
+  Style  [excel]
+  STYLE  [excel]
+  Style / Color  [excel]
+  Style Group  [excel]
+  Style Name  [excel]
+  Sub Brand Description  [excel]
+  Terms  [email]
+  Total  [excel]
+  TOTAL PIECES  [excel]
+  TOTAL UNITS  [excel]
+  Unit Price  [excel]
+  UNITS / PACKAGE  [excel]
+  Units per Size Run  [excel]
+  UPC  [excel]
+  UPC CODES  [excel]
+  YOUR PRICE  [excel]
+  Your Price  [excel]
